@@ -1,0 +1,20 @@
+{
+  "classes": [
+    "Blouses_Shirts",
+    "Dresses",
+    "Pants",
+    "Shorts",
+    "Sweaters",
+    "Tees_Tanks"
+  ],
+  "cnn_fraction": 0.5,
+  "encoder": "vision.onnx",
+  "heads": "heads.tflite",
+  "cnn": {
+    "parts": [
+      "cnn.part-1",
+      "cnn.part-2"
+    ],
+    "sha256": "0a29bb19efebbb0e7715023f49a0e2c60bf7d37dcd9540760e5f161431db7ec4"
+  }
+}
